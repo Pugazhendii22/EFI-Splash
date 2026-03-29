@@ -199,14 +199,3 @@ BGRT structs must be allocated in `EfiACPIReclaimMemory` — firmware treats thi
 - Open source EFI projects and community research on BGRT behavior
 
 ---
-
-## License
-
-MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-## Author
-
-**Pugazhendi** — BCA Student, Christ Arts and Science College, Puducherry  
-Cybersecurity enthusiast | SOC Analyst in training | UEFI/EFI systems explorer
