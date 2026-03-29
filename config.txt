@@ -1,0 +1,5 @@
+boot=\EFI\ubuntu\shimx64.efi
+image= x=0 y=0 path=splash.bmp
+resolution=0x0
+log=0
+debug=0
